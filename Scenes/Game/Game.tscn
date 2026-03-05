@@ -1,3 +1,13 @@
-[gd_scene format=3 uid="uid://cnvb2te3xudyx"]
+[gd_scene load_steps=3 format=3 uid="uid://cnvb2te3xudyx"]
+
+[ext_resource type="Texture2D" uid="uid://dld0amw77pxrh" path="res://Assets/background/rocks_2.png" id="1_rdw05"]
+[ext_resource type="PackedScene" uid="uid://c2wsj7ul88sil" path="res://Scenes/Tappy/Tappy.tscn" id="2_gwu2e"]
 
 [node name="Game" type="Node"]
+
+[node name="Rocks2" type="Sprite2D" parent="."]
+position = Vector2(185, 323)
+texture = ExtResource("1_rdw05")
+
+[node name="Tappy" parent="." instance=ExtResource("2_gwu2e")]
+position = Vector2(70, 423)
