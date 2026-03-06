@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+@onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
+
 const JUMP_POWER: float = -350.0
 var m_run_speed: int = 350
 var m_gravity: float = ProjectSettings.get("physics/2d/default_gravity")
@@ -28,6 +30,8 @@ func get_input() -> void:
 	if left:
 		velocity.x -= m_run_speed
 
+
+
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
 	velocity.y += m_gravity * delta
@@ -37,3 +41,11 @@ func _physics_process(delta: float) -> void:
 
 	get_input()
 	move_and_slide()
+	
+	if is_on_floor():
+		die()
+
+
+func die() -> void:
+	set_physics_process(false)
+	animated_sprite_2d.stop()

@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="TappyBird"
+config/tags=PackedStringArray("jumpstarter")
 run/main_scene="res://Scenes/Game/Game.tscn"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
