@@ -9,6 +9,8 @@ size = Vector2(46, 41)
 size = Vector2(64, 557)
 
 [node name="Pipe" type="Area2D"]
+collision_layer = 0
+collision_mask = 2
 
 [node name="SpritePipe" type="Sprite2D" parent="."]
 texture = ExtResource("1_k6n45")
