@@ -1,5 +1,7 @@
 extends CharacterBody2D
 
+class_name Tappy
+
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 const JUMP_POWER: float = -350.0
 var m_run_speed: int = 350
