@@ -75,12 +75,12 @@ theme_override_constants/margin_top = 64
 theme_override_constants/margin_right = 24
 theme_override_constants/margin_bottom = 24
 
-[node name="Label" type="Label" parent="MarginContainer"]
+[node name="GameTitle" type="Label" parent="MarginContainer"]
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
 text = "TAPPY
-BIRD"
+PLANE"
 label_settings = ExtResource("2_i3fi7")
 horizontal_alignment = 1
 vertical_alignment = 1
