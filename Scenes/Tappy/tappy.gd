@@ -2,6 +2,8 @@ extends CharacterBody2D
 
 class_name Tappy
 
+#signal on_plane_died
+
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 const JUMP_POWER: float = -350.0
 var m_run_speed: int = 350
@@ -44,4 +46,6 @@ func _physics_process(delta: float) -> void:
 		die()
 
 func die() -> void:
+	#on_plane_died.emit()
+	SignalHub.emit_on_plane_died()
 	get_tree().paused = true
