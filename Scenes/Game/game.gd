@@ -1,9 +1,17 @@
 extends Node
 const PIPES = preload("uid://cqw1mv1g66iyx")
 
+
 @onready var pipes_holder: Node = $PipesHolder
 @onready var upper_spawn: Marker2D = $UpperSpawn
 @onready var lower_spawn: Marker2D = $LowerSpawn
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel"):
+		GameManager.load_main_scene()
+		
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

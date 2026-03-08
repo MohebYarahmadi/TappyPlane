@@ -12,9 +12,13 @@ config_version=5
 
 config/name="TappyBird"
 config/tags=PackedStringArray("jumpstarter")
-run/main_scene="res://Scenes/Game/Game.tscn"
+run/main_scene="uid://bu71c00sm0tnq"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*res://Globals/gameManager.gd"
 
 [display]
 
@@ -32,6 +36,8 @@ naming/script_name_casing=4
 
 folder_colors={
 "res://Assets/": "green",
+"res://Globals/": "orange",
+"res://Resources/": "gray",
 "res://Scenes/": "red"
 }
 
