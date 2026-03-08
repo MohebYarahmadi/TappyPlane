@@ -37,7 +37,7 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_POWER
 		m_jumped = false
 
-	get_input()
+	#get_input()
 	move_and_slide()
 	
 	if is_on_floor():
