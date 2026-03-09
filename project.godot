@@ -19,7 +19,8 @@ config/icon="res://icon.svg"
 [autoload]
 
 GameManager="*res://Globals/gameManager.gd"
-SignalHub="*res://Globals/SignalHub.gd"
+SignalHub="*res://Globals/signalHub.gd"
+ScoreManager="*res://Globals/scoreManager.gd"
 
 [display]
 
@@ -37,6 +38,7 @@ naming/script_name_casing=4
 
 folder_colors={
 "res://Assets/": "green",
+"res://Classes/": "yellow",
 "res://Globals/": "blue",
 "res://Resources/": "purple",
 "res://Scenes/": "red"

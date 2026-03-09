@@ -32,6 +32,7 @@ func on_plane_died() -> void:
 	game_over_label.show()
 	sound.play()
 	timer.start()
+	ScoreManager._high_score = _points
 
 
 func on_point_scored() -> void:
