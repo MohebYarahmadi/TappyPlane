@@ -37,8 +37,8 @@ naming/script_name_casing=4
 
 folder_colors={
 "res://Assets/": "green",
-"res://Globals/": "orange",
-"res://Resources/": "gray",
+"res://Globals/": "blue",
+"res://Resources/": "purple",
 "res://Scenes/": "red"
 }
 
