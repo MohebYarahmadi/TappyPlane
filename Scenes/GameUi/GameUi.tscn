@@ -1,8 +1,9 @@
-[gd_scene load_steps=6 format=3 uid="uid://i30ax38evbo0"]
+[gd_scene load_steps=7 format=3 uid="uid://i30ax38evbo0"]
 
 [ext_resource type="Script" uid="uid://bipxt8y4gfcmx" path="res://Scenes/GameUi/gameUi.gd" id="1_anolp"]
 [ext_resource type="FontFile" uid="uid://83a8q0450xyf" path="res://Assets/fonts/LuckiestGuy-Regular.ttf" id="1_mb7aw"]
 [ext_resource type="LabelSettings" uid="uid://bocafit1ia1av" path="res://Resources/WhiteLabel_42.tres" id="2_anb74"]
+[ext_resource type="AudioStream" uid="uid://doaghe0e6gwp8" path="res://Assets/audio/game_over.wav" id="4_tt7lr"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_anb74"]
 font = ExtResource("1_mb7aw")
@@ -21,6 +22,7 @@ outline_color = Color(0.4730757, 0, 0.05023437, 1)
 shadow_color = Color(0.31400967, 2.4065375e-07, 9.62615e-08, 1)
 
 [node name="GameUi" type="Control"]
+process_mode = 3
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -61,3 +63,12 @@ layout_mode = 2
 size_flags_horizontal = 4
 text = "Press Space"
 label_settings = ExtResource("2_anb74")
+
+[node name="Sound" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_tt7lr")
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 2.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

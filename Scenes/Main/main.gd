@@ -8,3 +8,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	
 	if event is InputEventScreenTouch:
 		GameManager.load_game_scene()
+
+
+func _ready() -> void:
+	get_tree().paused = false

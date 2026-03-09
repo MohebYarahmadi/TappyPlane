@@ -1,7 +1,8 @@
-[gd_scene load_steps=11 format=3 uid="uid://c2wsj7ul88sil"]
+[gd_scene load_steps=12 format=3 uid="uid://c2wsj7ul88sil"]
 
 [ext_resource type="Script" uid="uid://c28ficvgvever" path="res://Scenes/Tappy/tappy.gd" id="1_46n2r"]
 [ext_resource type="Texture2D" uid="uid://1gr5vypbwbf0" path="res://Assets/plane/planes_sheet.png" id="1_e2xxp"]
+[ext_resource type="AudioStream" uid="uid://crxuiixhtmh8t" path="res://Assets/audio/engine.mp3" id="3_8i0lq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_46n2r"]
 atlas = ExtResource("1_e2xxp")
@@ -91,3 +92,9 @@ shape = SubResource("CircleShape2D_e2xxp")
 libraries = {
 &"": SubResource("AnimationLibrary_ssy2e")
 }
+
+[node name="Engine" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_8i0lq")
+volume_db = -10.0
+autoplay = true
+parameters/looping = false
