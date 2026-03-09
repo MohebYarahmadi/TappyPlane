@@ -6,7 +6,7 @@ const PIPES = preload("uid://cqw1mv1g66iyx")
 @onready var upper_spawn: Marker2D = $UpperSpawn
 @onready var lower_spawn: Marker2D = $LowerSpawn
 
-@export var m_Space: float = 0.0
+@export var m_Space: float = 50
 
 
 # Called when the node enters the scene tree for the first time.
@@ -23,7 +23,7 @@ func spawn_pipes() -> void:
 	new_pipe.position = Vector2(
 		randf_range(
 			upper_spawn.position.x,
-			upper_spawn.position.x + m_Space
+			(upper_spawn.position.x + m_Space) + m_Space
 		),
 		random_y
 	)

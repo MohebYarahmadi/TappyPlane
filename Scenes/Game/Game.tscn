@@ -1,17 +1,16 @@
 [gd_scene load_steps=6 format=3 uid="uid://cnvb2te3xudyx"]
 
 [ext_resource type="Script" uid="uid://c0xfytxbs4773" path="res://Scenes/Game/game.gd" id="1_ln2h6"]
-[ext_resource type="Texture2D" uid="uid://dld0amw77pxrh" path="res://Assets/background/rocks_2.png" id="1_rdw05"]
 [ext_resource type="PackedScene" uid="uid://c2wsj7ul88sil" path="res://Scenes/Tappy/Tappy.tscn" id="2_gwu2e"]
+[ext_resource type="PackedScene" uid="uid://daqnvs2ytwvrm" path="res://Scenes/ScrollingBg/ScrollingBg.tscn" id="2_y3kpf"]
 [ext_resource type="PackedScene" uid="uid://c5ictyg6l5udt" path="res://Scenes/Barrier/Barrier.tscn" id="3_xbxml"]
 [ext_resource type="PackedScene" uid="uid://i30ax38evbo0" path="res://Scenes/GameUi/GameUi.tscn" id="5_y3kpf"]
 
 [node name="Game" type="Node"]
 script = ExtResource("1_ln2h6")
 
-[node name="Rocks2" type="Sprite2D" parent="."]
-position = Vector2(185, 323)
-texture = ExtResource("1_rdw05")
+[node name="ScrollingBg" parent="." instance=ExtResource("2_y3kpf")]
+scale = Vector2(0.79, 0.79)
 
 [node name="Tappy" parent="." instance=ExtResource("2_gwu2e")]
 position = Vector2(70, 423)
